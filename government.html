@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Government &amp; Prime Contractor Support | ColeHart Enterprises</title>
-<meta name="description" content="ColeHart Enterprises supports government requirements through prime contracting, subcontracting, technical and IT support, program and project support, data and analytics, technical staffing, and documentation. Veteran-owned, SAM.gov registered.">
+<meta name="description" content="ColeHart Enterprises supports government requirements through prime contracting, subcontracting, technical and IT support, program and project support, data and analytics, technical staffing, and documentation. SBA-certified SDVOSB, SAM.gov registered and active.">
 <link rel="icon" type="image/png" href="images/logo-icon.png">
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-NYGXGHXY8R"></script>
@@ -39,13 +39,14 @@
   .snap-tbl td:first-child { color: var(--text2); width: 44%; }
   .snap-tbl td:last-child { color: var(--navy2); font-weight: 600; }
 
-  .sam-badge {
-    display: inline-flex; align-items: center; gap: 7px;
-    background: rgba(34,197,94,0.08); border: 1px solid rgba(34,197,94,0.25);
-    border-radius: 99px; padding: 5px 14px; margin-top: 14px;
+  .cert-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .cert-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    border-radius: 99px; padding: 5px 14px; font-size: 12px; font-weight: 600;
   }
-  .sam-dot { width: 7px; height: 7px; border-radius: 50%; background: #16a34a; flex-shrink: 0; }
-  .sam-text { font-size: 12px; font-weight: 600; color: #166534; }
+  .cert-badge-sdvosb { background: var(--accent); color: #fff; }
+  .cert-badge-sam { background: rgba(34,197,94,0.08); border: 1px solid rgba(34,197,94,0.25); color: #166534; }
+  .sam-dot { width: 7px; height: 7px; border-radius: 50%; background: #16a34a; flex-shrink: 0; display: inline-block; }
 
   .code-row { display: flex; gap: 10px; margin-bottom: 7px; align-items: flex-start; }
   .code-num { font-size: 12px; font-weight: 700; color: var(--accent); flex-shrink: 0; min-width: 48px; }
@@ -82,7 +83,7 @@
     <img src="images/logo-icon.png" alt="ColeHart Enterprises" class="nav-logo-img">
     <div>
       <div class="nav-logo-text">ColeHart Enterprises</div>
-      <span class="nav-logo-sub">Veteran-Owned</span>
+      <span class="nav-logo-sub">SDVOSB</span>
     </div>
   </a>
   <ul class="nav-links">
@@ -110,7 +111,7 @@
 <!-- ── HERO ── -->
 <section class="page-hero">
   <div class="page-hero-inner">
-    <div class="page-hero-eyebrow">Government &amp; Prime Contractors</div>
+    <div class="page-hero-eyebrow">SDVOSB · Government &amp; Prime Contractors</div>
     <h1>Technical capability, qualified personnel, and program support for government requirements.</h1>
     <p class="page-hero-sub">For contracting officers, prime contractor business-development teams, and program managers. ColeHart supports requirements through prime contracting, subcontracting, and defined project delivery.</p>
   </div>
@@ -119,7 +120,7 @@
 <!-- ── POSITIONING STRIP ── -->
 <div style="background:var(--navy2);padding:18px 56px;">
   <div class="content-section-inner" style="padding:0;">
-    <p style="font-size:13.5px;font-weight:300;color:rgba(255,255,255,0.7);line-height:1.7;max-width:none;">ColeHart Enterprises LLC is a veteran-owned small business providing technology and IT support, program and project support, data and analytics, technical staffing, and technical documentation for government agencies and the prime contractors that serve them.</p>
+    <p style="font-size:13.5px;font-weight:300;color:rgba(255,255,255,0.7);line-height:1.7;max-width:none;">ColeHart Enterprises LLC is a Service-Disabled Veteran-Owned Small Business (SDVOSB), SBA-certified through VetCert, providing technology and IT support, program and project support, data and analytics, technical staffing, and technical documentation for government agencies and the prime contractors that serve them.</p>
   </div>
 </div>
 
@@ -192,7 +193,8 @@
           <span class="cap-sec-label">Company Snapshot</span>
           <table class="snap-tbl">
             <tr><td>Company</td><td>ColeHart Enterprises LLC</td></tr>
-            <tr><td>Business Type</td><td>Veteran-Owned Small Business</td></tr>
+            <tr><td>Business Type</td><td>Service-Disabled Veteran-Owned Small Business (SDVOSB)</td></tr>
+            <tr><td>SBA Certification</td><td>SDVOSB — VetCert, Active</td></tr>
             <tr><td>Entity Type</td><td>Single-Member LLC</td></tr>
             <tr><td>State</td><td>South Carolina</td></tr>
             <tr><td>SAM.gov</td><td>Registered &amp; Active</td></tr>
@@ -201,9 +203,9 @@
             <tr><td>Point of Contact</td><td>David Hartford, Business Development</td></tr>
             <tr><td>Email</td><td><a href="mailto:info@colehartenterprises.com" style="color:var(--accent);font-weight:400;">info@colehartenterprises.com</a></td></tr>
           </table>
-          <div class="sam-badge">
-            <div class="sam-dot"></div>
-            <span class="sam-text">SAM.gov Registered &amp; Active</span>
+          <div class="cert-badges">
+            <span class="cert-badge cert-badge-sdvosb">SDVOSB Certified</span>
+            <span class="cert-badge cert-badge-sam"><span class="sam-dot"></span>SAM.gov Active</span>
           </div>
         </div>
 
@@ -275,7 +277,7 @@
 
 <!-- ── FOOTER ── -->
 <footer>
-  <div class="footer-copy">© 2026 ColeHart Enterprises LLC · Veteran-Owned · SAM.gov Registered</div>
+  <div class="footer-copy">© 2026 ColeHart Enterprises LLC · SDVOSB · SAM.gov Registered</div>
   <div class="footer-links">
     <a href="services.html">Services</a>
     <a href="government.html">Government</a>
