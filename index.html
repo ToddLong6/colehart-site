@@ -15,12 +15,16 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NYGXGHXY8R');</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <style>
   .hero-panel {
-    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(15,37,64,0.52); backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255,255,255,0.12);
     border-radius: 20px; padding: 28px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.35);
   }
   .hero-panel-label {
     font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
@@ -32,11 +36,14 @@
   }
   .hero-panel-row:last-child { border-bottom: none; }
   .hero-panel-row .k { font-size: 13px; font-weight: 600; color: white; min-width: 140px; }
-  .hero-panel-row .v { font-size: 13px; font-weight: 300; color: rgba(255,255,255,0.5); line-height: 1.5; }
+  .hero-panel-row .v { font-size: 13px; font-weight: 300; color: rgba(255,255,255,0.65); line-height: 1.5; }
 
   .gov-data-card {
-    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(15,37,64,0.52); backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255,255,255,0.12);
     border-radius: 20px; padding: 32px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.35);
   }
   .gov-data-row {
     display: flex; justify-content: space-between; gap: 16px;
@@ -93,6 +100,16 @@
   <a href="about.html" onclick="closeMenu()">About</a>
   <a href="contact.html" onclick="closeMenu()">Contact</a>
   <a href="contact.html?topic=partner" class="mobile-nav-cta" onclick="closeMenu()">Partner With Us →</a>
+  <div class="mobile-nav-social">
+    <a href="https://www.linkedin.com/company/colehart-enterprises/" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.63 1.63 0 0 0-1.63 1.63c0 .9.73 1.63 1.63 1.63.9 0 1.63-.73 1.63-1.63 0-.9-.73-1.63-1.63-1.63Z"/></svg>
+      <span>LinkedIn</span>
+    </a>
+    <a href="https://www.facebook.com/profile.php?id=61589922915487" target="_blank" rel="noopener" aria-label="Facebook">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12Z"/></svg>
+      <span>Facebook</span>
+    </a>
+  </div>
 </div>
 
 <!-- ── SECTION 1 — HERO ── -->
@@ -107,8 +124,8 @@
         <a href="contact.html?topic=partner" class="btn-ghost">Partner With ColeHart ↗</a>
       </div>
       <div class="hero-trust">
-        <div class="trust-item"><div class="trust-dot"></div>SDVOSB Certified</div>
-        <div class="trust-item"><div class="trust-dot"></div>SAM.gov Registered &amp; Active</div>
+        <div class="trust-item"><span class="trust-star">★</span>SBA-Certified SDVOSB</div>
+        <div class="trust-item"><span class="pulse-dot"></span>SAM.gov Registered &amp; Active</div>
         <div class="trust-item"><div class="trust-dot"></div>Government-Ready Structure</div>
       </div>
     </div>
@@ -144,19 +161,42 @@
     </div>
     <div class="trio-grid">
       <div class="trio-card">
-        <div class="trio-icon">🖥️</div>
+        <div class="trio-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="7" rx="2"></rect>
+            <rect x="2" y="14" width="20" height="7" rx="2"></rect>
+            <line x1="6" y1="6.5" x2="6.01" y2="6.5"></line>
+            <line x1="10" y1="6.5" x2="10.01" y2="6.5"></line>
+            <line x1="6" y1="17.5" x2="6.01" y2="17.5"></line>
+            <line x1="10" y1="17.5" x2="10.01" y2="17.5"></line>
+          </svg>
+        </div>
         <h3>Technology Services</h3>
         <p>Technical expertise and project support across IT infrastructure, systems, networks, data centers, Microsoft 365, cloud, automation, and documentation.</p>
         <a href="services.html#technology" class="division-link" style="display:inline-block;margin-top:14px;">Technology Services →</a>
       </div>
       <div class="trio-card">
-        <div class="trio-icon">📊</div>
+        <div class="trio-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="20" x2="18" y2="10"></line>
+            <line x1="12" y1="20" x2="12" y2="4"></line>
+            <line x1="6" y1="20" x2="6" y2="14"></line>
+            <line x1="2" y1="20" x2="22" y2="20"></line>
+          </svg>
+        </div>
         <h3>Data &amp; Program Services</h3>
         <p>Analytics, reporting, dashboards, business analysis, project support, program coordination, process mapping, and operational reporting.</p>
         <a href="services.html#data-program" class="division-link" style="display:inline-block;margin-top:14px;">Data &amp; Program Services →</a>
       </div>
       <div class="trio-card">
-        <div class="trio-icon">👥</div>
+        <div class="trio-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+        </div>
         <h3>Workforce Solutions</h3>
         <p>Qualified technical and professional personnel for temporary, project, contract, and subcontract requirements.</p>
         <a href="services.html#workforce" class="division-link" style="display:inline-block;margin-top:14px;">Workforce Solutions →</a>
@@ -174,17 +214,46 @@
     </div>
     <div class="trio-grid">
       <div class="trio-card">
-        <div class="trio-icon">🏛️</div>
+        <div class="trio-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="21" x2="21" y2="21"></line>
+            <line x1="4" y1="10" x2="20" y2="10"></line>
+            <polygon points="12 3 2 10 22 10 12 3"></polygon>
+            <line x1="6" y1="10" x2="6" y2="18"></line>
+            <line x1="10" y1="10" x2="10" y2="18"></line>
+            <line x1="14" y1="10" x2="14" y2="18"></line>
+            <line x1="18" y1="10" x2="18" y2="18"></line>
+          </svg>
+        </div>
         <h3>Government Agencies</h3>
         <p>Technology, program, data, documentation, and staffing support delivered through prime contracts, subcontracts, and defined project scopes.</p>
       </div>
       <div class="trio-card">
-        <div class="trio-icon">🤝</div>
+        <div class="trio-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 3h5v5"></path>
+            <path d="M8 21H3v-5"></path>
+            <path d="M21 3l-7.5 7.5"></path>
+            <path d="M3 21l7.5-7.5"></path>
+            <circle cx="12" cy="12" r="2.5"></circle>
+          </svg>
+        </div>
         <h3>Prime Contractors</h3>
         <p>A reliable small-business partner providing defined technical capabilities, qualified personnel, and project/program support for government requirements.</p>
       </div>
       <div class="trio-card">
-        <div class="trio-icon">🏢</div>
+        <div class="trio-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+            <line x1="9" y1="6" x2="9.01" y2="6"></line>
+            <line x1="15" y1="6" x2="15.01" y2="6"></line>
+            <line x1="9" y1="10" x2="9.01" y2="10"></line>
+            <line x1="15" y1="10" x2="15.01" y2="10"></line>
+            <line x1="9" y1="14" x2="9.01" y2="14"></line>
+            <line x1="15" y1="14" x2="15.01" y2="14"></line>
+            <line x1="9" y1="18" x2="15" y2="18"></line>
+          </svg>
+        </div>
         <h3>Commercial Organizations</h3>
         <p>Practical outcomes — better reporting, missing documentation, and temporary technical capacity — without adding permanent headcount.</p>
       </div>
@@ -201,22 +270,72 @@
     </div>
     <div class="trio-grid">
       <div class="trio-card">
-        <div class="trio-icon">📈</div>
+        <div class="trio-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+            <polyline points="16 7 22 7 22 13"></polyline>
+          </svg>
+        </div>
         <h3>Dashboard &amp; Reporting Setup</h3>
         <p>Convert spreadsheets, databases, and operational data into usable dashboards and recurring reports so management has real visibility.</p>
         <a href="commercial.html#dashboards" class="division-link" style="display:inline-block;margin-top:14px;">See how it works →</a>
       </div>
       <div class="trio-card">
-        <div class="trio-icon">📝</div>
+        <div class="trio-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="9" y1="13" x2="15" y2="13"></line>
+            <line x1="9" y1="17" x2="13" y2="17"></line>
+          </svg>
+        </div>
         <h3>Technical Documentation Package</h3>
-        <p>SOPs, runbooks, checklists, knowledge-base articles, and technical procedures — so critical processes no longer live only in employees' heads.</p>
+        <p>SOPs, runbooks, checklists, knowledge-base articles, and technical procedures, so critical processes no longer live only in employees' heads.</p>
         <a href="commercial.html#documentation" class="division-link" style="display:inline-block;margin-top:14px;">See what's included →</a>
       </div>
       <div class="trio-card">
-        <div class="trio-icon">🧩</div>
+        <div class="trio-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+            <circle cx="19" cy="11" r="2"></circle>
+          </svg>
+        </div>
         <h3>Contract Technical Resource</h3>
-        <p>Qualified IT, analytics, project, program, or technical personnel for a defined period — expertise without permanent headcount.</p>
+        <p>Qualified IT, analytics, project, program, or technical personnel for a defined period, providing expertise without permanent headcount.</p>
         <a href="commercial.html#contract-resource" class="division-link" style="display:inline-block;margin-top:14px;">See target roles →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SECTION: FEATURED CASE STUDY ── -->
+<section class="content-section alt" id="case-study">
+  <div class="content-section-inner">
+    <div class="sec-head" style="text-align:center;max-width:620px;margin:0 auto 40px;">
+      <span class="sec-label">Featured Case Study</span>
+      <h2 class="sec-h2">Proven Project Delivery</h2>
+      <p class="sec-sub">Real-world operational systems designed, deployed, and handed over to our clients.</p>
+    </div>
+
+    <div class="project-carousel-wrapper">
+      <div class="project-carousel-track">
+        <a href="case-study-staffing-dashboard.html" class="project-card">
+          <span class="project-tag">Workforce Management · Business Process Automation</span>
+          <h3 class="project-title">Organizational Hierarchy &amp; Staffing Dashboard</h3>
+          <p class="project-desc">Centralized employee and position data into an interactive, self-updating dashboard for a growing project workforce with automated reporting relationships and pipeline tracking.</p>
+          <div class="project-metrics">
+            <span class="project-metric-pill">38 Positions</span>
+            <span class="project-metric-pill">26 Active Staff</span>
+            <span class="project-metric-pill">12 Open Roles</span>
+            <span class="project-metric-pill">18 Leads</span>
+          </div>
+          <div class="project-link">View Case Study Details →</div>
+        </a>
+      </div>
+      <div class="project-carousel-controls">
+        <button class="carousel-arrow" aria-label="Previous project" onclick="scrollCarousel(this, -1)">←</button>
+        <button class="carousel-arrow" aria-label="Next project" onclick="scrollCarousel(this, 1)">→</button>
       </div>
     </div>
   </div>
@@ -236,9 +355,27 @@
         <span class="sec-label gold-label">Business Data</span>
         <div style="margin-top:16px;">
           <div class="gov-data-row"><span class="k">Certification</span><span class="v">SDVOSB · SBA VetCert</span></div>
-          <div class="gov-data-row"><span class="k">Unique Entity ID</span><span class="v">QMEXHNTJYJR3</span></div>
-          <div class="gov-data-row"><span class="k">CAGE Code</span><span class="v">1CQK6</span></div>
-          <div class="gov-data-row"><span class="k">SAM.gov</span><span class="v">Registered &amp; Active</span></div>
+          <div class="gov-data-row">
+            <span class="k">Unique Entity ID</span>
+            <span class="v">
+              <code>QMEXHNTJYJR3</code>
+              <button type="button" class="copy-code-btn" onclick="copyCredential('QMEXHNTJYJR3', this)" aria-label="Copy UEI" title="Copy UEI">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                <span class="copy-text">Copy</span>
+              </button>
+            </span>
+          </div>
+          <div class="gov-data-row">
+            <span class="k">CAGE Code</span>
+            <span class="v">
+              <code>1CQK6</code>
+              <button type="button" class="copy-code-btn" onclick="copyCredential('1CQK6', this)" aria-label="Copy CAGE" title="Copy CAGE">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                <span class="copy-text">Copy</span>
+              </button>
+            </span>
+          </div>
+          <div class="gov-data-row"><span class="k">SAM.gov</span><span class="v"><span class="pulse-dot"></span>Registered &amp; Active</span></div>
           <div class="gov-data-row"><span class="k">Business Type</span><span class="v">Veteran-Owned LLC</span></div>
         </div>
       </div>
@@ -254,7 +391,7 @@
       <h2 class="sec-h2">A Partner You Can Put on Contract</h2>
     </div>
     <div class="why-grid">
-      <div class="why-item"><h3>Flexible delivery</h3><p>Project-based work, staff augmentation, subcontract support, and managed deliverables — matched to how you buy.</p></div>
+      <div class="why-item"><h3>Flexible delivery</h3><p>Project-based work, staff augmentation, subcontract support, and managed deliverables, matched to how you buy.</p></div>
       <div class="why-item"><h3>Practitioner-led delivery</h3><p>Work is planned and performed by people who have run IT operations, data center support, and program/PMO functions firsthand.</p></div>
       <div class="why-item"><h3>Veteran-led leadership</h3><p>Built on a foundation of military service, structure, documentation, and follow-through.</p></div>
       <div class="why-item"><h3>Government-ready business structure</h3><p>SAM.gov registered and active, with UEI and CAGE code on file and ready to contract.</p></div>
@@ -278,7 +415,7 @@
 <section class="cta-band">
   <div class="cta-inner">
     <h2>Let's talk about your project.</h2>
-    <p>Technology support, program support, or qualified technical personnel — tell us what you need and we'll respond within 1–2 business days.</p>
+    <p>Technology support, program support, or qualified technical personnel: tell us what you need and we'll respond within 1-2 business days.</p>
     <div class="cta-btns">
       <a href="contact.html" class="btn-primary">Contact ColeHart →</a>
       <a href="services.html" class="btn-secondary">Explore Our Services</a>
@@ -299,6 +436,14 @@
     <a href="privacy.html">Privacy</a>
     <a href="terms.html">Terms</a>
   </div>
+  <div class="footer-social">
+    <a href="https://www.linkedin.com/company/colehart-enterprises/" target="_blank" rel="noopener" aria-label="ColeHart Enterprises on LinkedIn" title="LinkedIn">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.63 1.63 0 0 0-1.63 1.63c0 .9.73 1.63 1.63 1.63.9 0 1.63-.73 1.63-1.63 0-.9-.73-1.63-1.63-1.63Z"/></svg>
+    </a>
+    <a href="https://www.facebook.com/profile.php?id=61589922915487" target="_blank" rel="noopener" aria-label="ColeHart Enterprises on Facebook" title="Facebook">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12Z"/></svg>
+    </a>
+  </div>
 </footer>
 
 <script>
@@ -311,6 +456,43 @@
       closeMenu()
     }
   })
+  function copyCredential(text, btn) {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(onSuccess).catch(fallback);
+    } else {
+      fallback();
+    }
+    function onSuccess() {
+      var txt = btn.querySelector('.copy-text');
+      var orig = txt ? txt.textContent : '';
+      btn.classList.add('copied');
+      if (txt) txt.textContent = 'Copied!';
+      setTimeout(function() {
+        btn.classList.remove('copied');
+        if (txt) txt.textContent = orig;
+      }, 2000);
+    }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); onSuccess(); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+  }
+  function scrollCarousel(btn, dir) {
+    var wrapper = btn.closest('.project-carousel-wrapper');
+    if (!wrapper) return;
+    var track = wrapper.querySelector('.project-carousel-track');
+    if (track) {
+      var card = track.querySelector('.project-card');
+      var step = card ? (card.offsetWidth + 24) * dir : 380 * dir;
+      track.scrollBy({ left: step, behavior: 'smooth' });
+    }
+  }
 </script>
 </body>
 </html>
