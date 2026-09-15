@@ -6,13 +6,23 @@
 <title>About ColeHart Enterprises | SDVOSB Technology &amp; Professional Services</title>
 <link rel="icon" type="image/png" href="images/logo-icon.png">
 <meta name="description" content="ColeHart Enterprises is an SBA-certified Service-Disabled Veteran-Owned Small Business (SDVOSB) providing technology, data and program support, and qualified technical personnel to government agencies, prime contractors, and commercial organizations.">
+<meta property="og:title" content="About ColeHart Enterprises | SDVOSB Technology &amp; Professional Services">
+<meta property="og:description" content="ColeHart Enterprises is an SBA-certified Service-Disabled Veteran-Owned Small Business (SDVOSB) providing technology, data and program support, and qualified technical personnel.">
+<meta property="og:url" content="https://colehartenterprises.com/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ColeHart Enterprises">
+<meta property="og:image" content="https://colehartenterprises.com/images/hero-bg.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About ColeHart Enterprises | SDVOSB Technology &amp; Professional Services">
+<meta name="twitter:description" content="ColeHart Enterprises is an SBA-certified Service-Disabled Veteran-Owned Small Business (SDVOSB) providing technology, data and program support, and qualified technical personnel.">
+<meta name="twitter:image" content="https://colehartenterprises.com/images/hero-bg.jpg">
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-NYGXGHXY8R"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NYGXGHXY8R');</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <style>
   .about-block { margin-bottom: 44px; }
@@ -134,8 +144,26 @@
       <div class="cred-grid">
         <div class="cred-card"><div class="cred-k">Certification</div><div class="cred-v">SDVOSB · SBA VetCert</div></div>
         <div class="cred-card"><div class="cred-k">SAM.gov</div><div class="cred-v">Registered &amp; Active</div></div>
-        <div class="cred-card"><div class="cred-k">Unique Entity ID</div><div class="cred-v">QMEXHNTJYJR3</div></div>
-        <div class="cred-card"><div class="cred-k">CAGE Code</div><div class="cred-v">1CQK6</div></div>
+        <div class="cred-card">
+          <div class="cred-k">Unique Entity ID</div>
+          <div class="cred-v" style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
+            <span>QMEXHNTJYJR3</span>
+            <button type="button" class="copy-code-btn light-btn" onclick="copyCredential('QMEXHNTJYJR3', this)" aria-label="Copy UEI" title="Copy UEI">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+              <span class="copy-text">Copy</span>
+            </button>
+          </div>
+        </div>
+        <div class="cred-card">
+          <div class="cred-k">CAGE Code</div>
+          <div class="cred-v" style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
+            <span>1CQK6</span>
+            <button type="button" class="copy-code-btn light-btn" onclick="copyCredential('1CQK6', this)" aria-label="Copy CAGE" title="Copy CAGE">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+              <span class="copy-text">Copy</span>
+            </button>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -216,6 +244,36 @@
     var btn = document.querySelector('.hamburger')
     if (menu.classList.contains('open') && !menu.contains(e.target) && !btn.contains(e.target)) { closeMenu() }
   })
+  function copyCredential(text, btn) {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(onSuccess).catch(fallback);
+    } else {
+      fallback();
+    }
+    function onSuccess() {
+      var txt = btn.querySelector('.copy-text');
+      var orig = txt ? txt.textContent : '';
+      btn.classList.add('copied');
+      if (txt) txt.textContent = 'Copied!';
+      setTimeout(function() {
+        btn.classList.remove('copied');
+        if (txt) txt.textContent = orig;
+      }, 2000);
+    }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        onSuccess();
+      } catch (e) {}
+      document.body.removeChild(ta);
+    }
+  }
 </script>
 </body>
 </html>
