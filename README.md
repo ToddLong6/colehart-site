@@ -1,42 +1,35 @@
 # ColeHart Enterprises — Main Site
 
-`opticheck-site` is the public marketing website for **ColeHart Enterprises LLC** —
-*Technology. Talent. Program Support.*
+The public marketing website for **ColeHart Enterprises LLC**, an SBA-certified
+SDVOSB specializing in government and commercial product sourcing and distribution.
 
 ## What it is
 
 A static, multi-page website built with:
 
-- HTML — top-level pages (`index.html`, `services.html`, `government.html`,
-  `commercial.html`, `about.html`, `contact.html`, `insights.html`,
-  `privacy.html`, `terms.html`) plus the printable capability statement in
-  `government/capability-print.html`
+- HTML: `index.html`, `products.html`, `government.html`, `quote.html`,
+  `about.html`, `contact.html`, `privacy.html`, `terms.html`, plus the printable
+  capability statement in `government/capability-print.html`
 - Shared CSS (`css/style.css`)
-- Static assets (`images/`, `robots.txt`, `sitemap.xml`, `CNAME`, and a
-  downloadable PDF guide)
+- Static assets (`images/`, `robots.txt`, `sitemap.xml`, `CNAME`, capability statement PDF)
 
 No build step, framework, or bundler.
 
+`services.html`, `commercial.html`, `insights.html`, and
+`case-study-staffing-dashboard.html` are redirect stubs left over from the
+earlier services-focused site, so old links keep working.
+
 ## What it does
 
-The site positions ColeHart as an SBA-certified Service-Disabled
-Veteran-Owned Small Business (SDVOSB) technology and professional services company serving three audiences — government agencies, prime
-contractors, and commercial organizations — across three service areas:
+Positions ColeHart as an SDVOSB product supplier for federal, state, and local
+government, schools, utilities, prime contractors, and commercial buyers across
+six product lines: power and backup, network and IT hardware, cabling and
+connectivity, electrical equipment, HVAC and filtration, and MRO, tools and safety.
+The primary call to action is the **Request a Quote** form (`quote.html`).
 
-1. **Technology Services** — IT infrastructure, systems, networks, data centers,
-   Microsoft 365 / SharePoint, cloud, automation, and technical documentation
-2. **Data & Program Services** — analytics, dashboards, reporting, business
-   analysis, and project/program coordination
-3. **Workforce Solutions** — qualified technical and professional personnel for
-   project, contract, and subcontract requirements
+Business data: UEI `QMEXHNTJYJR3`, CAGE `1CQK6`, primary NAICS 423610.
 
-It also presents three direct commercial solutions (Dashboard & Reporting Setup,
-Technical Documentation Package, Contract Technical Resource) and a government /
-prime-contractor capability page with business credentials (SDVOSB / SBA
-VetCert, Veteran-Owned, SAM.gov Registered & Active, UEI `QMEXHNTJYJR3`,
-CAGE `1CQK6`).
-
-Contact and lead-capture use Formspree (`formspree.io/f/mgorykdv`) with an
+Quote and contact forms submit to Formspree (`formspree.io/f/mgorykdv`) with an
 EmailJS auto-reply.
 
 ## Internal tools

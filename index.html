@@ -3,73 +3,51 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ColeHart Enterprises | Technology, Program Support &amp; Workforce Solutions</title>
+<title>ColeHart Enterprises | SDVOSB Product Sourcing &amp; Distribution</title>
 <link rel="icon" type="image/png" href="images/logo-icon.png">
-<meta name="description" content="ColeHart Enterprises provides technology services, data and program support, technical documentation, staffing, and government subcontracting support for agencies, prime contractors, and commercial organizations. SBA-certified SDVOSB, SAM.gov registered and active.">
-<meta property="og:title" content="ColeHart Enterprises | Technology, Program Support &amp; Workforce Solutions">
-<meta property="og:description" content="SBA-certified SDVOSB providing technology services, data and program support, and qualified technical personnel for government agencies, prime contractors, and commercial organizations.">
-<meta property="og:url" content="https://colehartenterprises.com">
+<meta name="description" content="ColeHart Enterprises is an SBA-certified SDVOSB supplying electrical, power, IT and networking, HVAC, and facility maintenance products to government agencies, schools, utilities, and commercial organizations.">
+<meta property="og:title" content="ColeHart Enterprises | SDVOSB Product Sourcing &amp; Distribution">
+<meta property="og:description" content="ColeHart Enterprises is an SBA-certified SDVOSB supplying electrical, power, IT and networking, HVAC, and facility maintenance products to government agencies, schools, utilities, and commercial organizations.">
+<meta property="og:url" content="https://colehartenterprises.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ColeHart Enterprises">
 <meta property="og:image" content="https://colehartenterprises.com/images/hero-bg.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ColeHart Enterprises | Technology, Program Support &amp; Workforce Solutions">
-<meta name="twitter:description" content="SBA-certified SDVOSB providing technology services, data and program support, and qualified technical personnel.">
+<meta name="twitter:title" content="ColeHart Enterprises | SDVOSB Product Sourcing &amp; Distribution">
+<meta name="twitter:description" content="ColeHart Enterprises is an SBA-certified SDVOSB supplying electrical, power, IT and networking, HVAC, and facility maintenance products to government agencies, schools, utilities, and commercial organizations.">
 <meta name="twitter:image" content="https://colehartenterprises.com/images/hero-bg.jpg">
-
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-NYGXGHXY8R"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NYGXGHXY8R');</script>
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <style>
-  .hero-panel {
-    background: rgba(15,37,64,0.52); backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(255,255,255,0.12);
-    border-radius: 20px; padding: 28px;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.35);
-  }
-  .hero-panel-label {
-    font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--accent3); margin-bottom: 16px;
-  }
-  .hero-panel-row {
-    display: flex; align-items: flex-start; gap: 12px; padding: 11px 0;
-    border-bottom: 1px solid rgba(255,255,255,0.07);
-  }
-  .hero-panel-row:last-child { border-bottom: none; }
-  .hero-panel-row .k { font-size: 13px; font-weight: 600; color: white; min-width: 140px; }
-  .hero-panel-row .v { font-size: 13px; font-weight: 300; color: rgba(255,255,255,0.65); line-height: 1.5; }
-
-  .gov-data-card {
-    background: rgba(15,37,64,0.52); backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(255,255,255,0.12);
-    border-radius: 20px; padding: 32px;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.35);
-  }
-  .gov-data-row {
-    display: flex; justify-content: space-between; gap: 16px;
-    padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,0.07);
-  }
+  .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  @media (max-width: 900px) { .why-grid { grid-template-columns: 1fr; } }
+  .why-item { background: white; border: 1px solid var(--gray3); border-radius: 14px; padding: 24px; border-top: 3px solid var(--gold); }
+  .why-item h3 { font-size: 15px; font-weight: 600; color: var(--navy2); margin-bottom: 8px; }
+  .why-item p { font-size: 13px; font-weight: 300; color: var(--text2); line-height: 1.65; }
+  .gov-split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  @media (max-width: 820px) { .gov-split { grid-template-columns: 1fr; gap: 32px; } }
+  .gov-data-card { background: rgba(15,37,64,0.52); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.12); border-radius: 20px; padding: 32px; box-shadow: 0 20px 50px rgba(0,0,0,0.35); }
+  .gov-data-row { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,0.07); }
   .gov-data-row:last-child { border-bottom: none; }
   .gov-data-row .k { font-size: 12px; color: rgba(255,255,255,0.35); }
   .gov-data-row .v { font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.75); text-align: right; }
-
-  .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  @media (max-width: 900px) { .why-grid { grid-template-columns: 1fr; } }
-  .why-item {
-    background: white; border: 1px solid var(--gray3); border-radius: 14px;
-    padding: 24px; border-top: 3px solid var(--gold);
-  }
-  .why-item h3 { font-size: 15px; font-weight: 600; color: var(--navy2); margin-bottom: 8px; }
-  .why-item p { font-size: 13px; font-weight: 300; color: var(--text2); line-height: 1.65; }
-
-  .gov-split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
-  @media (max-width: 820px) { .gov-split { grid-template-columns: 1fr; gap: 32px; } }
+  .fit-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .fit-tag { background: white; border: 1px solid var(--gray3); border-radius: 99px; padding: 6px 14px; font-size: 12.5px; color: var(--text2); }
+  .step-num { font-family: var(--fh, 'Plus Jakarta Sans'), sans-serif; font-size: 13px; font-weight: 800; color: var(--gold); letter-spacing: 0.08em; margin-bottom: 10px; }
+  .prod-list { list-style: none; margin-top: 12px; display: flex; flex-direction: column; gap: 6px; }
+  .prod-list li { font-size: 13px; color: var(--text2); line-height: 1.5; display: flex; gap: 9px; }
+  .prod-list li::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); flex-shrink: 0; margin-top: 7px; }
+  .hero-panel { background: rgba(15,37,64,0.52); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.12); border-radius: 20px; padding: 28px; box-shadow: 0 20px 50px rgba(0,0,0,0.35); }
+  .hero-panel-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent3); margin-bottom: 16px; }
+  .hero-panel-row { display: flex; align-items: flex-start; gap: 12px; padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,0.07); }
+  .hero-panel-row:last-child { border-bottom: none; }
+  .hero-panel-row .k { font-size: 13px; font-weight: 600; color: white; min-width: 130px; }
+  .hero-panel-row .v { font-size: 13px; font-weight: 300; color: rgba(255,255,255,0.65); line-height: 1.5; }
+  .trio-grid.six { row-gap: 24px; }
 </style>
 </head>
 <body>
@@ -85,346 +63,212 @@
   </a>
   <ul class="nav-links">
     <li><a href="index.html" class="active">Home</a></li>
-    <li><a href="services.html">Services</a></li>
+    <li><a href="products.html">Products</a></li>
     <li><a href="government.html">Government</a></li>
-    <li><a href="commercial.html">Commercial</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
-  <a href="contact.html?topic=partner" class="nav-cta">Partner With Us →</a>
-  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
-    <span></span><span></span><span></span>
-  </button>
+  <a href="quote.html" class="nav-cta">Request a Quote →</a>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
 </nav>
 
-<!-- ── MOBILE MENU ── -->
 <div class="mobile-nav" id="mobile-nav">
   <a href="index.html" onclick="closeMenu()">Home</a>
-  <a href="services.html" onclick="closeMenu()">Services</a>
+  <a href="products.html" onclick="closeMenu()">Products</a>
   <a href="government.html" onclick="closeMenu()">Government</a>
-  <a href="commercial.html" onclick="closeMenu()">Commercial</a>
   <a href="about.html" onclick="closeMenu()">About</a>
   <a href="contact.html" onclick="closeMenu()">Contact</a>
-  <a href="contact.html?topic=partner" class="mobile-nav-cta" onclick="closeMenu()">Partner With Us →</a>
+  <a href="quote.html" class="mobile-nav-cta" onclick="closeMenu()">Request a Quote →</a>
   <div class="mobile-nav-social">
-    <a href="https://www.linkedin.com/company/colehart-enterprises/" target="_blank" rel="noopener" aria-label="LinkedIn">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.63 1.63 0 0 0-1.63 1.63c0 .9.73 1.63 1.63 1.63.9 0 1.63-.73 1.63-1.63 0-.9-.73-1.63-1.63-1.63Z"/></svg>
-      <span>LinkedIn</span>
-    </a>
-    <a href="https://www.facebook.com/profile.php?id=61589922915487" target="_blank" rel="noopener" aria-label="Facebook">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12Z"/></svg>
-      <span>Facebook</span>
-    </a>
+    <a href="https://www.linkedin.com/company/colehart-enterprises/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.63 1.63 0 0 0-1.63 1.63c0 .9.73 1.63 1.63 1.63.9 0 1.63-.73 1.63-1.63 0-.9-.73-1.63-1.63-1.63Z"/></svg><span>LinkedIn</span></a>
+    <a href="https://www.facebook.com/profile.php?id=61589922915487" target="_blank" rel="noopener" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12Z"/></svg><span>Facebook</span></a>
   </div>
 </div>
 
-<!-- ── SECTION 1 — HERO ── -->
+<!-- ── HERO ── -->
 <section class="hero">
   <div class="hero-inner">
     <div>
-      <div class="hero-eyebrow">Technology · Talent · Program Support</div>
-      <h1 class="hero-h1">Technology. Talent.<br><em>Program Support.</em></h1>
-      <p class="hero-sub">ColeHart Enterprises helps government agencies, prime contractors, and commercial organizations execute critical projects through technology services, data and program support, and qualified technical personnel.</p>
+      <div class="hero-eyebrow">SDVOSB · Government &amp; Commercial Product Supply</div>
+      <h1 class="hero-h1">The equipment that keeps<br><em>your facilities running.</em></h1>
+      <p class="hero-sub">ColeHart Enterprises sources and delivers electrical, power, IT and networking, HVAC, and facility maintenance products for government agencies, schools, utilities, and commercial organizations. Send us the part numbers and we'll send back a firm quote.</p>
       <div class="hero-btns">
-        <a href="services.html" class="btn-primary">Explore Our Services →</a>
-        <a href="contact.html?topic=partner" class="btn-ghost">Partner With ColeHart ↗</a>
+        <a href="quote.html" class="btn-primary">Request a Quote →</a>
+        <a href="products.html" class="btn-ghost">View Products ↗</a>
       </div>
       <div class="hero-trust">
         <div class="trust-item"><span class="trust-star">★</span>SBA-Certified SDVOSB</div>
         <div class="trust-item"><span class="pulse-dot"></span>SAM.gov Registered &amp; Active</div>
-        <div class="trust-item"><div class="trust-dot"></div>Government-Ready Structure</div>
+        <div class="trust-item"><div class="trust-dot"></div>Shipped Direct to Your Facility</div>
       </div>
     </div>
-
     <div class="hero-panel">
-      <div class="hero-panel-label">What We Deliver</div>
-      <div class="hero-panel-row">
-        <div class="k">Technology</div>
-        <div class="v">IT infrastructure, systems, networks, cloud, Microsoft 365, automation</div>
-      </div>
-      <div class="hero-panel-row">
-        <div class="k">Data &amp; Program</div>
-        <div class="v">Analytics, dashboards, reporting, business analysis, program coordination</div>
-      </div>
-      <div class="hero-panel-row">
-        <div class="k">Workforce</div>
-        <div class="v">Qualified technical and professional personnel for project, contract, and subcontract needs</div>
-      </div>
-      <div class="hero-panel-row">
-        <div class="k">Delivery</div>
-        <div class="v">Prime contracting, subcontracting, staff augmentation, fixed-scope projects</div>
-      </div>
+      <div class="hero-panel-label">What We Supply</div>
+      <div class="hero-panel-row"><div class="k">Power &amp; Backup</div><div class="v">UPS systems, batteries, PDUs, surge protection</div></div>
+      <div class="hero-panel-row"><div class="k">Network &amp; IT</div><div class="v">Racks, cabinets, switches, computers, peripherals</div></div>
+      <div class="hero-panel-row"><div class="k">Cabling</div><div class="v">Fiber and copper cable, patch cords, panels, connectors</div></div>
+      <div class="hero-panel-row"><div class="k">Electrical &amp; HVAC</div><div class="v">Wiring supplies, components, instrumentation, air filters</div></div>
+      <div class="hero-panel-row"><div class="k">MRO &amp; Safety</div><div class="v">Tools, fasteners, PPE, maintenance supplies</div></div>
     </div>
   </div>
 </section>
 
-<!-- ── SECTION 2 — THREE CORE SERVICES ── -->
+<!-- ── HOW IT WORKS ── -->
 <section class="divisions">
   <div class="divisions-inner">
     <div class="sec-head">
-      <span class="sec-label">Core Services</span>
-      <h2 class="sec-h2">Three Ways ColeHart Supports Your Mission</h2>
+      <span class="sec-label">How It Works</span>
+      <h2 class="sec-h2">From Requirement to Delivery</h2>
     </div>
     <div class="trio-grid">
       <div class="trio-card">
-        <div class="trio-icon">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="3" width="20" height="7" rx="2"></rect>
-            <rect x="2" y="14" width="20" height="7" rx="2"></rect>
-            <line x1="6" y1="6.5" x2="6.01" y2="6.5"></line>
-            <line x1="10" y1="6.5" x2="10.01" y2="6.5"></line>
-            <line x1="6" y1="17.5" x2="6.01" y2="17.5"></line>
-            <line x1="10" y1="17.5" x2="10.01" y2="17.5"></line>
-          </svg>
-        </div>
-        <h3>Technology Services</h3>
-        <p>Technical expertise and project support across IT infrastructure, systems, networks, data centers, Microsoft 365, cloud, automation, and documentation.</p>
-        <a href="services.html#technology" class="division-link" style="display:inline-block;margin-top:14px;">Technology Services →</a>
+        <div class="trio-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg></div>
+        <div class="step-num">STEP 1</div>
+        <h3>Send your requirement</h3>
+        <p>Part numbers, a spec sheet, a brand-name-or-equal list, or a solicitation number. Whatever you have is a good place to start.</p>
       </div>
       <div class="trio-card">
-        <div class="trio-icon">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="18" y1="20" x2="18" y2="10"></line>
-            <line x1="12" y1="20" x2="12" y2="4"></line>
-            <line x1="6" y1="20" x2="6" y2="14"></line>
-            <line x1="2" y1="20" x2="22" y2="20"></line>
-          </svg>
-        </div>
-        <h3>Data &amp; Program Services</h3>
-        <p>Analytics, reporting, dashboards, business analysis, project support, program coordination, process mapping, and operational reporting.</p>
-        <a href="services.html#data-program" class="division-link" style="display:inline-block;margin-top:14px;">Data &amp; Program Services →</a>
+        <div class="trio-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="9" y1="13" x2="15" y2="13"></line><line x1="9" y1="17" x2="13" y2="17"></line></svg></div>
+        <div class="step-num">STEP 2</div>
+        <h3>Get a firm quote</h3>
+        <p>Manufacturer, part number, quantity, lead time, and delivered price on each line, so you can compare and approve quickly.</p>
       </div>
       <div class="trio-card">
-        <div class="trio-icon">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-            <circle cx="9" cy="7" r="4"></circle>
-            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-          </svg>
-        </div>
-        <h3>Workforce Solutions</h3>
-        <p>Qualified technical and professional personnel for temporary, project, contract, and subcontract requirements.</p>
-        <a href="services.html#workforce" class="division-link" style="display:inline-block;margin-top:14px;">Workforce Solutions →</a>
+        <div class="trio-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg></div>
+        <div class="step-num">STEP 3</div>
+        <h3>We deliver</h3>
+        <p>We coordinate the order, ship it direct to your facility, track it to delivery, and stay your single point of contact throughout.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ── SECTION 3 — WHO WE SERVE ── -->
+<!-- ── PRODUCT LINES ── -->
 <section class="content-section alt">
   <div class="content-section-inner">
-    <div class="sec-head" style="text-align:center;max-width:560px;margin:0 auto 40px;">
-      <span class="sec-label">Who We Serve</span>
-      <h2 class="sec-h2">Built for Three Types of Buyer</h2>
+    <div class="sec-head" style="text-align:center;max-width:600px;margin:0 auto 40px;">
+      <span class="sec-label">Product Lines</span>
+      <h2 class="sec-h2">What We Supply</h2>
+      <p class="sec-sub">If it goes into a building, a network room, or a maintenance shop, ask us about it.</p>
     </div>
-    <div class="trio-grid">
+    <div class="trio-grid six">
       <div class="trio-card">
-        <div class="trio-icon">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="3" y1="21" x2="21" y2="21"></line>
-            <line x1="4" y1="10" x2="20" y2="10"></line>
-            <polygon points="12 3 2 10 22 10 12 3"></polygon>
-            <line x1="6" y1="10" x2="6" y2="18"></line>
-            <line x1="10" y1="10" x2="10" y2="18"></line>
-            <line x1="14" y1="10" x2="14" y2="18"></line>
-            <line x1="18" y1="10" x2="18" y2="18"></line>
-          </svg>
-        </div>
-        <h3>Government Agencies</h3>
-        <p>Technology, program, data, documentation, and staffing support delivered through prime contracts, subcontracts, and defined project scopes.</p>
+        <div class="trio-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="18" height="10" rx="2"></rect><line x1="22" y1="11" x2="22" y2="13"></line><polyline points="11 9 8 12 12 12 9 15"></polyline></svg></div>
+        <h3>Power &amp; Backup</h3>
+        <p>Keep critical equipment running through outages and power problems.</p>
+        <a href="products.html#power" class="division-link" style="display:inline-block;margin-top:14px;">See products →</a>
       </div>
       <div class="trio-card">
-        <div class="trio-icon">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M16 3h5v5"></path>
-            <path d="M8 21H3v-5"></path>
-            <path d="M21 3l-7.5 7.5"></path>
-            <path d="M3 21l7.5-7.5"></path>
-            <circle cx="12" cy="12" r="2.5"></circle>
-          </svg>
-        </div>
-        <h3>Prime Contractors</h3>
-        <p>A reliable small-business partner providing defined technical capabilities, qualified personnel, and project/program support for government requirements.</p>
+        <div class="trio-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="2"></rect><rect x="2" y="14" width="20" height="7" rx="2"></rect><line x1="6" y1="6.5" x2="6.01" y2="6.5"></line><line x1="6" y1="17.5" x2="6.01" y2="17.5"></line></svg></div>
+        <h3>Network &amp; IT Hardware</h3>
+        <p>Racks, enclosures, and the hardware that fills them.</p>
+        <a href="products.html#network" class="division-link" style="display:inline-block;margin-top:14px;">See products →</a>
       </div>
       <div class="trio-card">
-        <div class="trio-icon">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
-            <line x1="9" y1="6" x2="9.01" y2="6"></line>
-            <line x1="15" y1="6" x2="15.01" y2="6"></line>
-            <line x1="9" y1="10" x2="9.01" y2="10"></line>
-            <line x1="15" y1="10" x2="15.01" y2="10"></line>
-            <line x1="9" y1="14" x2="9.01" y2="14"></line>
-            <line x1="15" y1="14" x2="15.01" y2="14"></line>
-            <line x1="9" y1="18" x2="15" y2="18"></line>
-          </svg>
-        </div>
-        <h3>Commercial Organizations</h3>
-        <p>Practical outcomes — better reporting, missing documentation, and temporary technical capacity — without adding permanent headcount.</p>
+        <div class="trio-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v6a4 4 0 0 0 4 4h8a4 4 0 0 1 4 4v2"></path><rect x="2" y="2" width="4" height="3" rx="1"></rect><rect x="18" y="19" width="4" height="3" rx="1"></rect></svg></div>
+        <h3>Cabling &amp; Connectivity</h3>
+        <p>Fiber and copper infrastructure for network rooms and buildings.</p>
+        <a href="products.html#cabling" class="division-link" style="display:inline-block;margin-top:14px;">See products →</a>
+      </div>
+      <div class="trio-card">
+        <div class="trio-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></div>
+        <h3>Electrical Equipment</h3>
+        <p>Electrical supplies and components for facilities and maintenance teams.</p>
+        <a href="products.html#electrical" class="division-link" style="display:inline-block;margin-top:14px;">See products →</a>
+      </div>
+      <div class="trio-card">
+        <div class="trio-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.59 4.59A2 2 0 1 1 11 8H2"></path><path d="M12.59 19.41A2 2 0 1 0 14 16H2"></path><path d="M17.73 7.73A2.5 2.5 0 1 1 19.5 12H2"></path></svg></div>
+        <h3>HVAC &amp; Filtration</h3>
+        <p>Filters and components to keep air handlers and cooling equipment maintained.</p>
+        <a href="products.html#hvac" class="division-link" style="display:inline-block;margin-top:14px;">See products →</a>
+      </div>
+      <div class="trio-card">
+        <div class="trio-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg></div>
+        <h3>MRO, Tools &amp; Safety</h3>
+        <p>Maintenance, repair, and operations supplies for facility and shop teams.</p>
+        <a href="products.html#mro" class="division-link" style="display:inline-block;margin-top:14px;">See products →</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ── SECTION 4 — FEATURED SOLUTIONS ── -->
+<!-- ── WHO WE SERVE ── -->
 <section class="content-section">
   <div class="content-section-inner">
     <div class="sec-head" style="text-align:center;max-width:560px;margin:0 auto 40px;">
-      <span class="sec-label">Featured Solutions</span>
-      <h2 class="sec-h2">Direct Solutions for Commercial Buyers</h2>
+      <span class="sec-label">Who We Serve</span>
+      <h2 class="sec-h2">Built for Public and Commercial Buyers</h2>
     </div>
     <div class="trio-grid">
       <div class="trio-card">
-        <div class="trio-icon">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
-            <polyline points="16 7 22 7 22 13"></polyline>
-          </svg>
-        </div>
-        <h3>Dashboard &amp; Reporting Setup</h3>
-        <p>Convert spreadsheets, databases, and operational data into usable dashboards and recurring reports so management has real visibility.</p>
-        <a href="commercial.html#dashboards" class="division-link" style="display:inline-block;margin-top:14px;">See how it works →</a>
+        <div class="trio-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="21" x2="21" y2="21"></line><line x1="4" y1="10" x2="20" y2="10"></line><polygon points="12 3 2 10 22 10 12 3"></polygon><line x1="6" y1="10" x2="6" y2="18"></line><line x1="10" y1="10" x2="10" y2="18"></line><line x1="14" y1="10" x2="14" y2="18"></line><line x1="18" y1="10" x2="18" y2="18"></line></svg></div>
+        <h3>Federal Agencies</h3>
+        <p>SBA-certified SDVOSB, eligible for SDVOSB set-aside and sole-source awards. SAM.gov registered with UEI and CAGE on file.</p>
       </div>
       <div class="trio-card">
-        <div class="trio-icon">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-            <polyline points="14 2 14 8 20 8"></polyline>
-            <line x1="9" y1="13" x2="15" y2="13"></line>
-            <line x1="9" y1="17" x2="13" y2="17"></line>
-          </svg>
-        </div>
-        <h3>Technical Documentation Package</h3>
-        <p>SOPs, runbooks, checklists, knowledge-base articles, and technical procedures, so critical processes no longer live only in employees' heads.</p>
-        <a href="commercial.html#documentation" class="division-link" style="display:inline-block;margin-top:14px;">See what's included →</a>
+        <div class="trio-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg></div>
+        <h3>State, Local, Schools &amp; Utilities</h3>
+        <p>Supply bids, annual supply contracts, and one-time purchases for counties, cities, school districts, colleges, and utilities.</p>
       </div>
       <div class="trio-card">
-        <div class="trio-icon">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-            <circle cx="12" cy="7" r="4"></circle>
-            <circle cx="19" cy="11" r="2"></circle>
-          </svg>
-        </div>
-        <h3>Contract Technical Resource</h3>
-        <p>Qualified IT, analytics, project, program, or technical personnel for a defined period, providing expertise without permanent headcount.</p>
-        <a href="commercial.html#contract-resource" class="division-link" style="display:inline-block;margin-top:14px;">See target roles →</a>
+        <div class="trio-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--gold)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect><line x1="9" y1="6" x2="9.01" y2="6"></line><line x1="15" y1="6" x2="15.01" y2="6"></line><line x1="9" y1="10" x2="9.01" y2="10"></line><line x1="15" y1="10" x2="15.01" y2="10"></line><line x1="9" y1="18" x2="15" y2="18"></line></svg></div>
+        <h3>Primes &amp; Commercial</h3>
+        <p>A veteran-owned supply partner for prime contractors, facility teams, and businesses that need products sourced and delivered.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ── SECTION: FEATURED CASE STUDY ── -->
-<section class="content-section alt" id="case-study">
-  <div class="content-section-inner">
-    <div class="sec-head" style="text-align:center;max-width:620px;margin:0 auto 40px;">
-      <span class="sec-label">Featured Case Study</span>
-      <h2 class="sec-h2">Proven Project Delivery</h2>
-      <p class="sec-sub">Real-world operational systems designed, deployed, and handed over to our clients.</p>
-    </div>
-
-    <div class="project-carousel-wrapper">
-      <div class="project-carousel-track">
-        <a href="case-study-staffing-dashboard.html" class="project-card">
-          <span class="project-tag">Workforce Management · Business Process Automation</span>
-          <h3 class="project-title">Organizational Hierarchy &amp; Staffing Dashboard</h3>
-          <p class="project-desc">Centralized employee and position data into an interactive, self-updating dashboard for a growing project workforce with automated reporting relationships and pipeline tracking.</p>
-          <div class="project-metrics">
-            <span class="project-metric-pill">38 Positions</span>
-            <span class="project-metric-pill">26 Active Staff</span>
-            <span class="project-metric-pill">12 Open Roles</span>
-            <span class="project-metric-pill">18 Leads</span>
-          </div>
-          <div class="project-link">View Case Study Details →</div>
-        </a>
-      </div>
-      <div class="project-carousel-controls">
-        <button class="carousel-arrow" aria-label="Previous project" onclick="scrollCarousel(this, -1)">←</button>
-        <button class="carousel-arrow" aria-label="Next project" onclick="scrollCarousel(this, 1)">→</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── SECTION 5 — GOVERNMENT &amp; PRIME CONTRACTOR SUPPORT ── -->
+<!-- ── GOVERNMENT ── -->
 <section class="content-section dark">
   <div class="content-section-inner">
     <div class="gov-split">
       <div>
-        <span class="sec-label gold-label">Government &amp; Prime Contractor Support</span>
-        <h2 class="sec-h2" style="color:white;margin-bottom:16px;">Built to Support Government Missions and Prime Contractor Requirements</h2>
-        <p style="font-size:15px;font-weight:300;color:rgba(255,255,255,0.55);line-height:1.75;margin-bottom:28px;">ColeHart can support technical, program, data, documentation, and staffing requirements through prime contracting, subcontracting, and defined project delivery.</p>
+        <span class="sec-label gold-label">Government Buyers</span>
+        <h2 class="sec-h2" style="color:white;margin-bottom:16px;">Set-aside ready. Easy to put on contract.</h2>
+        <p style="font-size:15px;font-weight:300;color:rgba(255,255,255,0.55);line-height:1.75;margin-bottom:28px;">ColeHart is registered under product NAICS and PSC codes for power, electrical, IT, cabling, HVAC, and MRO supplies. Our capability statement lists every code.</p>
         <a href="government.html" class="btn-gold">View Government Capabilities →</a>
       </div>
       <div class="gov-data-card">
         <span class="sec-label gold-label">Business Data</span>
         <div style="margin-top:16px;">
           <div class="gov-data-row"><span class="k">Certification</span><span class="v">SDVOSB · SBA VetCert</span></div>
-          <div class="gov-data-row">
-            <span class="k">Unique Entity ID</span>
-            <span class="v">
-              <code>QMEXHNTJYJR3</code>
-              <button type="button" class="copy-code-btn" onclick="copyCredential('QMEXHNTJYJR3', this)" aria-label="Copy UEI" title="Copy UEI">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                <span class="copy-text">Copy</span>
-              </button>
-            </span>
-          </div>
-          <div class="gov-data-row">
-            <span class="k">CAGE Code</span>
-            <span class="v">
-              <code>1CQK6</code>
-              <button type="button" class="copy-code-btn" onclick="copyCredential('1CQK6', this)" aria-label="Copy CAGE" title="Copy CAGE">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                <span class="copy-text">Copy</span>
-              </button>
-            </span>
-          </div>
+          <div class="gov-data-row"><span class="k">Unique Entity ID</span><span class="v"><code>QMEXHNTJYJR3</code> <button type="button" class="copy-code-btn" onclick="copyCredential('QMEXHNTJYJR3', this)" aria-label="Copy UEI" title="Copy UEI"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="copy-text">Copy</span></button></span></div>
+          <div class="gov-data-row"><span class="k">CAGE Code</span><span class="v"><code>1CQK6</code> <button type="button" class="copy-code-btn" onclick="copyCredential('1CQK6', this)" aria-label="Copy CAGE" title="Copy CAGE"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="copy-text">Copy</span></button></span></div>
+          <div class="gov-data-row"><span class="k">Primary NAICS</span><span class="v">423610</span></div>
           <div class="gov-data-row"><span class="k">SAM.gov</span><span class="v"><span class="pulse-dot"></span>Registered &amp; Active</span></div>
-          <div class="gov-data-row"><span class="k">Business Type</span><span class="v">Veteran-Owned LLC</span></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ── SECTION 6 — WHY COLEHART ── -->
+<!-- ── WHY COLEHART ── -->
 <section class="content-section alt">
   <div class="content-section-inner">
     <div class="sec-head" style="text-align:center;max-width:560px;margin:0 auto 40px;">
       <span class="sec-label">Why ColeHart</span>
-      <h2 class="sec-h2">A Partner You Can Put on Contract</h2>
+      <h2 class="sec-h2">A Supplier That Knows the Equipment</h2>
     </div>
     <div class="why-grid">
-      <div class="why-item"><h3>Flexible delivery</h3><p>Project-based work, staff augmentation, subcontract support, and managed deliverables, matched to how you buy.</p></div>
-      <div class="why-item"><h3>Practitioner-led delivery</h3><p>Work is planned and performed by people who have run IT operations, data center support, and program/PMO functions firsthand.</p></div>
-      <div class="why-item"><h3>Veteran-led leadership</h3><p>Built on a foundation of military service, structure, documentation, and follow-through.</p></div>
-      <div class="why-item"><h3>Government-ready business structure</h3><p>SAM.gov registered and active, with UEI and CAGE code on file and ready to contract.</p></div>
-      <div class="why-item"><h3>Scalable staffing &amp; partner model</h3><p>Recruit, qualify, contract, manage, invoice, and quality-control technical personnel at the scale a project needs.</p></div>
-      <div class="why-item"><h3>Quality-focused delivery</h3><p>Clear scope, documented work, and completed deliverables on every engagement.</p></div>
+      <div class="why-item"><h3>Technical experience</h3><p>Led by a 21-year Army electronics veteran and DCOM&reg;-certified data center and critical-infrastructure operations manager.</p></div>
+      <div class="why-item"><h3>Sourced to your spec</h3><p>Manufacturer-specific identification and sourcing, including brand-name or equal requirements.</p></div>
+      <div class="why-item"><h3>Flexible fulfillment</h3><p>Order-based procurement, shipped direct to the receiving facility where suppliers and contracts allow.</p></div>
+      <div class="why-item"><h3>One point of contact</h3><p>Quotes, orders, delivery tracking, documentation, and issue resolution handled by one accountable contact.</p></div>
+      <div class="why-item"><h3>Clear, complete quotes</h3><p>Every line shows the manufacturer, part number, lead time, and delivered price.</p></div>
+      <div class="why-item"><h3>Veteran-owned</h3><p>Built on military discipline: clear communication, documented steps, and follow-through on every order.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ── SECTION 7 — PARTNER WITH COLEHART ── -->
-<section class="content-section">
-  <div class="content-section-inner" style="max-width:760px;text-align:center;">
-    <span class="sec-label">Partner With ColeHart</span>
-    <h2 class="sec-h2" style="margin-bottom:16px;">Need a Reliable Small-Business Partner?</h2>
-    <p style="font-size:16px;font-weight:300;color:var(--text2);line-height:1.75;margin-bottom:32px;">We work with prime contractors and organizations on subcontracting, staffing, technical support, documentation, data, and program-support opportunities. Tell us what your requirement looks like and we'll show you where ColeHart fits.</p>
-    <a href="contact.html?topic=partner" class="btn-gold">Partner With Us →</a>
-  </div>
-</section>
-
-<!-- ── SECTION 8 — CONTACT CTA ── -->
+<!-- ── CTA ── -->
 <section class="cta-band">
   <div class="cta-inner">
-    <h2>Let's talk about your project.</h2>
-    <p>Technology support, program support, or qualified technical personnel: tell us what you need and we'll respond within 1-2 business days.</p>
+    <h2>Have a requirement? Send it over.</h2>
+    <p>Part numbers, a spec sheet, or a solicitation number. We respond within 1–2 business days.</p>
     <div class="cta-btns">
-      <a href="contact.html" class="btn-primary">Contact ColeHart →</a>
-      <a href="services.html" class="btn-secondary">Explore Our Services</a>
+      <a href="quote.html" class="btn-primary">Request a Quote →</a>
+      <a href="contact.html" class="btn-secondary">Contact ColeHart</a>
     </div>
   </div>
 </section>
@@ -433,22 +277,17 @@
 <footer>
   <div class="footer-copy">© 2026 ColeHart Enterprises LLC · SDVOSB · SAM.gov Registered</div>
   <div class="footer-links">
-    <a href="services.html">Services</a>
+    <a href="products.html">Products</a>
     <a href="government.html">Government</a>
-    <a href="commercial.html">Commercial</a>
+    <a href="quote.html">Request a Quote</a>
     <a href="about.html">About</a>
-    <a href="insights.html">Insights</a>
     <a href="contact.html">Contact</a>
     <a href="privacy.html">Privacy</a>
     <a href="terms.html">Terms</a>
   </div>
   <div class="footer-social">
-    <a href="https://www.linkedin.com/company/colehart-enterprises/" target="_blank" rel="noopener" aria-label="ColeHart Enterprises on LinkedIn" title="LinkedIn">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.63 1.63 0 0 0-1.63 1.63c0 .9.73 1.63 1.63 1.63.9 0 1.63-.73 1.63-1.63 0-.9-.73-1.63-1.63-1.63Z"/></svg>
-    </a>
-    <a href="https://www.facebook.com/profile.php?id=61589922915487" target="_blank" rel="noopener" aria-label="ColeHart Enterprises on Facebook" title="Facebook">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12Z"/></svg>
-    </a>
+    <a href="https://www.linkedin.com/company/colehart-enterprises/" target="_blank" rel="noopener" aria-label="ColeHart Enterprises on LinkedIn" title="LinkedIn"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.63 1.63 0 0 0-1.63 1.63c0 .9.73 1.63 1.63 1.63.9 0 1.63-.73 1.63-1.63 0-.9-.73-1.63-1.63-1.63Z"/></svg></a>
+    <a href="https://www.facebook.com/profile.php?id=61589922915487" target="_blank" rel="noopener" aria-label="ColeHart Enterprises on Facebook" title="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12Z"/></svg></a>
   </div>
 </footer>
 
@@ -456,48 +295,22 @@
   function toggleMenu() { document.getElementById('mobile-nav').classList.toggle('open') }
   function closeMenu() { document.getElementById('mobile-nav').classList.remove('open') }
   document.addEventListener('click', function(e) {
-    var menu = document.getElementById('mobile-nav')
-    var btn  = document.querySelector('.hamburger')
-    if (menu.classList.contains('open') && !menu.contains(e.target) && !btn.contains(e.target)) {
-      closeMenu()
-    }
-  })
+    var menu = document.getElementById('mobile-nav'), btn = document.querySelector('.hamburger');
+    if (menu.classList.contains('open') && !menu.contains(e.target) && !btn.contains(e.target)) { closeMenu() }
+  });
   function copyCredential(text, btn) {
-    if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(text).then(onSuccess).catch(fallback);
-    } else {
-      fallback();
-    }
     function onSuccess() {
-      var txt = btn.querySelector('.copy-text');
-      var orig = txt ? txt.textContent : '';
-      btn.classList.add('copied');
-      if (txt) txt.textContent = 'Copied!';
-      setTimeout(function() {
-        btn.classList.remove('copied');
-        if (txt) txt.textContent = orig;
-      }, 2000);
+      var txt = btn.querySelector('.copy-text'), orig = txt ? txt.textContent : '';
+      btn.classList.add('copied'); if (txt) txt.textContent = 'Copied!';
+      setTimeout(function() { btn.classList.remove('copied'); if (txt) txt.textContent = orig; }, 2000);
     }
     function fallback() {
-      var ta = document.createElement('textarea');
-      ta.value = text;
-      ta.style.position = 'fixed';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select();
+      var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
       try { document.execCommand('copy'); onSuccess(); } catch (e) {}
       document.body.removeChild(ta);
     }
-  }
-  function scrollCarousel(btn, dir) {
-    var wrapper = btn.closest('.project-carousel-wrapper');
-    if (!wrapper) return;
-    var track = wrapper.querySelector('.project-carousel-track');
-    if (track) {
-      var card = track.querySelector('.project-card');
-      var step = card ? (card.offsetWidth + 24) * dir : 380 * dir;
-      track.scrollBy({ left: step, behavior: 'smooth' });
-    }
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(text).then(onSuccess).catch(fallback); } else { fallback(); }
   }
 </script>
 </body>
