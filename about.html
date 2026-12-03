@@ -41,6 +41,34 @@
   .prod-list { list-style: none; margin-top: 12px; display: flex; flex-direction: column; gap: 6px; }
   .prod-list li { font-size: 13px; color: var(--text2); line-height: 1.5; display: flex; gap: 9px; }
   .prod-list li::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); flex-shrink: 0; margin-top: 7px; }
+  .page-hero-inner { text-align: center; }
+  .page-hero-eyebrow { justify-content: center; }
+  .page-hero h1, .page-hero-sub { margin-left: auto; margin-right: auto; }
+  .about-block { margin-bottom: 44px; }
+  .about-block:last-child { margin-bottom: 0; }
+  .about-label { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; display: block; }
+  .about-body { font-size: 15px; font-weight: 300; color: var(--text2); line-height: 1.8; }
+  .about-body p { margin-bottom: 14px; }
+  .about-body p:last-child { margin-bottom: 0; }
+  .supply-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 600px) { .supply-grid { grid-template-columns: 1fr; } }
+  .supply-card { background: var(--light); border: 1px solid var(--gray3); border-radius: 12px; padding: 16px 18px; }
+  .supply-card h3 { font-size: 14px; font-weight: 600; color: var(--navy2); margin-bottom: 6px; }
+  .supply-card p { font-size: 13px; font-weight: 300; color: var(--text2); line-height: 1.6; }
+  .value-strip { background: var(--light); border: 1px solid var(--gray3); border-radius: 14px; padding: 20px 24px; }
+  .value-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  .value-tag { background: white; border: 1px solid var(--gray3); border-radius: 99px; padding: 5px 14px; font-size: 13px; font-weight: 500; color: var(--navy2); }
+  .leader-card { background: var(--light); border: 1px solid var(--gray3); border-left: 3px solid var(--gold); border-radius: 14px; padding: 22px 24px; }
+  .leader-name { font-size: 16px; font-weight: 600; color: var(--navy2); margin-bottom: 4px; }
+  .leader-title { font-size: 11px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 10px; }
+  .leader-focus { font-size: 13.5px; font-weight: 300; color: var(--text2); line-height: 1.7; }
+  .cred-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  @media (max-width: 700px) { .cred-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 480px) { .cred-grid { grid-template-columns: 1fr; } }
+  .cred-card { background: var(--light); border: 1px solid var(--gray3); border-radius: 12px; padding: 16px 18px; }
+  .cred-k { font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gray2); margin-bottom: 5px; }
+  .cred-v { font-size: 13px; font-weight: 600; color: var(--navy2); }
+  .divider { border: none; border-top: 1px solid var(--gray3); margin: 44px 0; }
 </style>
 </head>
 <body>
@@ -111,14 +139,14 @@
 
     <div class="about-block">
       <span class="about-label">What We Supply</span>
-      <ul class="support-list">
-        <li>Power &amp; Backup: UPS systems, single and three-phase, replacement ups batteries, pdus: basic, metered, and switched, surge protection</li>
-        <li>Network &amp; IT Hardware: Server racks, cabinets, and wall-mount enclosures, rack shelves, rails, and accessories, network switches and transceivers, computers and peripherals</li>
-        <li>Cabling &amp; Connectivity: Fiber optic cable and patch cords, cat6 / cat6a copper cable, patch panels, jacks, and connectors, fiber enclosures and cassettes</li>
-        <li>Electrical Equipment: Electrical hardware and wiring supplies, electrical components and devices, instrumentation, indicators, and transmitters, industrial power supplies</li>
-        <li>HVAC &amp; Filtration: Pleated air filters, MERV 8 to 16, high-efficiency and specialty filters, hvac components and parts, air purification products</li>
-        <li>MRO, Tools &amp; Safety: Hand and power tools, fasteners and hardware, ppe: gloves, eyewear, hi-vis, safety equipment</li>
-      </ul>
+      <div class="supply-grid">
+        <div class="supply-card"><h3>Power &amp; Backup</h3><p>UPS systems, single and three-phase · Replacement UPS batteries · PDUs: basic, metered, and switched · Surge protection</p></div>
+        <div class="supply-card"><h3>Network &amp; IT Hardware</h3><p>Server racks, cabinets, and wall-mount enclosures · Rack shelves, rails, and accessories · Network switches and transceivers · Computers and peripherals</p></div>
+        <div class="supply-card"><h3>Cabling &amp; Connectivity</h3><p>Fiber optic cable and patch cords · Cat6 / Cat6A copper cable · Patch panels, jacks, and connectors · Fiber enclosures and cassettes</p></div>
+        <div class="supply-card"><h3>Electrical Equipment</h3><p>Electrical hardware and wiring supplies · Electrical components and devices · Instrumentation, indicators, and transmitters · Industrial power supplies</p></div>
+        <div class="supply-card"><h3>HVAC &amp; Filtration</h3><p>Pleated air filters, MERV 8 to 16 · High-efficiency and specialty filters · HVAC components and parts · Air purification products</p></div>
+        <div class="supply-card"><h3>MRO, Tools &amp; Safety</h3><p>Hand and power tools · Fasteners and hardware · PPE: gloves, eyewear, hi-vis · Safety equipment</p></div>
+      </div>
     </div>
 
     <hr class="divider">
@@ -163,7 +191,7 @@
 
     <div class="about-block">
       <span class="about-label">Leadership</span>
-      <div class="leader-grid">
+      <div>
         <div class="leader-card">
           <div class="leader-name">David Hartford</div>
           <div class="leader-title">Founder · Operations &amp; Business Development</div>

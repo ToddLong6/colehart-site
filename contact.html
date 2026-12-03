@@ -43,6 +43,14 @@
   .prod-list { list-style: none; margin-top: 12px; display: flex; flex-direction: column; gap: 6px; }
   .prod-list li { font-size: 13px; color: var(--text2); line-height: 1.5; display: flex; gap: 9px; }
   .prod-list li::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); flex-shrink: 0; margin-top: 7px; }
+  .page-hero-inner { text-align: center; }
+  .page-hero-eyebrow { justify-content: center; }
+  .page-hero h1, .page-hero-sub { margin-left: auto; margin-right: auto; }
+  .cv-icon { display: flex; align-items: center; gap: 10px; }
+  .cv-icon svg { flex-shrink: 0; }
+  .cv-brand { width: 30px; height: 30px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; color: white; flex-shrink: 0; }
+  .cv-li { background: #0a66c2; }
+  .cv-fb { background: #1877f2; }
 </style>
 </head>
 <body>
@@ -144,10 +152,10 @@
     </div>
 
     <div class="contact-cards">
-      <div class="contact-card"><div class="contact-lbl">Email</div><div class="contact-val"><a href="mailto:info@colehartenterprises.com">info@colehartenterprises.com</a></div></div>
-      <div class="contact-card"><div class="contact-lbl">Response Time</div><div class="contact-val">1–2 business days</div></div>
-      <div class="contact-card"><div class="contact-lbl">LinkedIn</div><div class="contact-val"><a href="https://www.linkedin.com/company/colehart-enterprises/" target="_blank" rel="noopener">linkedin.com/company/colehart-enterprises</a></div></div>
-      <div class="contact-card"><div class="contact-lbl">Facebook</div><div class="contact-val"><a href="https://www.facebook.com/profile.php?id=61589922915487" target="_blank" rel="noopener">ColeHart on Facebook</a></div></div>
+      <div class="contact-card"><div class="contact-lbl">Email</div><div class="contact-val cv-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><polyline points="22 6 12 13 2 6"></polyline></svg><a href="mailto:info@colehartenterprises.com">info@colehartenterprises.com</a></div></div>
+      <div class="contact-card"><div class="contact-lbl">Response Time</div><div class="contact-val cv-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg><span>1–2 business days</span></div></div>
+      <div class="contact-card"><div class="contact-lbl">LinkedIn</div><div class="contact-val cv-icon"><span class="cv-brand cv-li"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.63 1.63 0 0 0-1.63 1.63c0 .9.73 1.63 1.63 1.63.9 0 1.63-.73 1.63-1.63 0-.9-.73-1.63-1.63-1.63Z"/></svg></span><a href="https://www.linkedin.com/company/colehart-enterprises/" target="_blank" rel="noopener">ColeHart on LinkedIn</a></div></div>
+      <div class="contact-card"><div class="contact-lbl">Facebook</div><div class="contact-val cv-icon"><span class="cv-brand cv-fb"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12Z"/></svg></span><a href="https://www.facebook.com/profile.php?id=61589922915487" target="_blank" rel="noopener">ColeHart on Facebook</a></div></div>
     </div>
   </div>
 </section>
